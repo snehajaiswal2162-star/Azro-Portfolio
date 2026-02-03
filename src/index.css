@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: anzo1;
+  src: url(../public/font/file1-B5Lp_o-A.woff2);
+}
+
+@font-face {
+  font-family: anzo2;
+  src: url(../public/font/file2-CI4uSGJA.woff2);
+}
+@font-face {
+  font-family: anzo3;
+  src: url(../public/font/file3-C9KfY69P.woff2);
+}
+@font-face {
+  font-family: anzo4;
+  src: url(../public/font/file4-B5Lp_o-A.woff2);
+}
+@font-face {
+  font-family: anzo5;
+  src: url(../public/font/file5-qSkmV5U_.woff2);
+}
+@font-face {
+  font-family: anzo5;
+  src: url(../public/font/remixicon-BVUuWktn.woff2);
+}
+
+/* *{
+  color: #fff;
+} */
+
+.page1-in{
+  position: relative;
+   perspective: 1000px;
+}
+#sectionPage2{
+  position: relative;
+   perspective: 3000px;
+}
+
+#section5Page{
+  perspective: 3000px;
+  position: relative;
+}
+
+#tiltDiv{
+  width: fit-content;
+  transition: all .3s ease;
+}
